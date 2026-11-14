@@ -5,10 +5,19 @@ artifacts:
   agentic-access/cloudera-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/cloudera-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/cloudera-authentication.yml:
     method: searched
     evidence: declared in the artifact
   capabilities/cloudera-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   changelog/cloudera-changelog.yml:
@@ -17,14 +26,26 @@ artifacts:
   cli/cloudera-cli.yml:
     method: searched
     evidence: declared in the artifact
+  compliance/cloudera-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   conformance/cloudera-conformance.yml:
     method: derived
     evidence: declared in the artifact
   conventions/cloudera-conventions.yml:
     method: derived
     evidence: declared in the artifact
+  data-license/cloudera-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/cloudera-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  deprecation/cloudera-deprecation-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/cloudera-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/cloudera-problem-types.yml:
     method: derived
@@ -39,6 +60,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   hosts/cloudera-hosts.yml:
@@ -359,7 +383,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -423,6 +447,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/cloudera-lifecycle.yml:
@@ -772,6 +799,9 @@ artifacts:
   plans/cloudera-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/cloudera-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/cloudera-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -804,6 +834,9 @@ artifacts:
     evidence: declared in the artifact
   sla/cloudera-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/cloudera-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vendors/cloudera-vendors.yml:
     method: unknown
